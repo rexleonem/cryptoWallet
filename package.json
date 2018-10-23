@@ -2,10 +2,10 @@
   "name": "jswallet",
   "productName": "jswallet",
   "version": "1.0.0",
-  "description": "My Electron application description",
+  "description": "node/electron/react based bitcoin wallet",
   "main": "src/index.js",
   "scripts": {
-    "start": "electron-forge start",
+    "start": "node init && electron-forge start",
     "package": "electron-forge package",
     "make": "electron-forge make",
     "publish": "electron-forge publish",
